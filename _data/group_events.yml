@@ -1,11 +1,23 @@
 # In-person events hosted by individual member groups.
 # Past vs upcoming is derived from `date` at build time — no manual moving.
 # Fields: group, title, city, date (YYYY-MM-DD), url
+- group: "C++ Serbia"
+  title: "End of the Year Lightning Talks"
+  city: "Belgrade"
+  date: 2026-12-23
+  url: "https://www.meetup.com/cpp-serbia/events/317700482/"
+
 - group: "PDXCPP"
   title: "PDXCPP - Monthly Meetup"
   city: "Portland, OR"
   date: 2026-12-15
   url: "https://www.meetup.com/pdxcpp/events/317310084/"
+
+- group: "StockholmCpp"
+  title: "SwedenCpp Julfika 🎄☕"
+  city: "Stockholm"
+  date: 2026-12-09
+  url: "https://www.meetup.com/stockholmcpp/events/317662048/"
 
 - group: "Chicago C/C++ Users Group"
   title: "Presenter's Present: Presently Presenting Presentation Program, present, In C++"
